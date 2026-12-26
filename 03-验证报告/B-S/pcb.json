@@ -1,0 +1,43 @@
+{
+  "pcb": {
+    "itemType": "PCB",
+    "uuid": "47780123e3e17fca",
+    "name": "PCB1",
+    "parentProjectUuid": "5f018f7f9244affbd1e2065005e150ed2570607204c6372453018bca262e363f",
+    "parentBoardName": "TraceKey-B-S"
+  },
+  "board": {
+    "pcb": {
+      "itemType": "PCB",
+      "uuid": "47780123e3e17fca",
+      "name": "PCB1",
+      "parentProjectUuid": "5f018f7f9244affbd1e2065005e150ed2570607204c6372453018bca262e363f",
+      "parentBoardName": "TraceKey-B-S"
+    },
+    "uuid": "850a6ad231e368a3",
+    "name": "TraceKey-B-S",
+    "zIndex": 1,
+    "schematic": {
+      "itemType": "Schematic",
+      "uuid": "6c95abd69b98e300",
+      "page": [
+        {
+          "itemType": "Schematic Page",
+          "uuid": "e035531fb6ef6851",
+          "name": "P1",
+          "parentSchematicUuid": "6c95abd69b98e300",
+          "showTitleBlock": true,
+          "titleBlockData": {}
+        }
+      ],
+      "parentProjectUuid": "5f018f7f9244affbd1e2065005e150ed2570607204c6372453018bca262e363f",
+      "parentBoardName": "TraceKey-B-S",
+      "name": "Schematic1"
+    },
+    "parentProjectUuid": "5f018f7f9244affbd1e2065005e150ed2570607204c6372453018bca262e363f",
+    "itemType": "Board"
+  },
+  "components": 10,
+  "lines": 51,
+  "copper": 51
+}

@@ -1,0 +1,26 @@
+{
+  "variant": "B-L",
+  "files": {
+    "TraceKey-B-L.eprj3": "f67568a7dce375d3173b7bb4719022bd08b752006859e4e01f7887f074e54502",
+    "pcb/PCB1.epcb2": "5322d0c8f0b5029d1e936349fa1d8e51ca34fb87f8711f9498b7d214e23c6ee4",
+    "sch/Schematic1/P1.esch2": "9fb347db1596a980a661ab6d156ad2223452bdbc2f50b26c14195a175353de47",
+    "sch/Schematic1/Schematic1.ecfg": "5eeac0f3d64467a09779291b5cd6f173de9bd90889a164def3befb5b0b275c06"
+  },
+  "date": "2026-12-26T16:27:43+08:00",
+  "bridge": "4.1.128.eafc08c8",
+  "source_unchanged": true,
+  "copy_changes": [
+    "TraceKey-B-L.eprj3"
+  ],
+  "exports": {
+    "SCH.net": "4090b496bef1ca44e8eeb7711e9040333be6823384907fb85812b6aa6e687aa3",
+    "SCH.png": "02d3b65e4113e63c0eca6cf1d692386c93e4b956958e3e99a42027dcece6e619",
+    "SCH.pdf": "7ff505528354c1ec109837e62b0c9bd83b315224e785688a9373feb177d6bcaf",
+    "PCB.net": "a671d1b59ae8892a63b08def2a6d9b712b3f1ed08f9e2ece3c34020deec2fe7c",
+    "PCB.ipc": "e65f0e506fa2e6a371fc28ddc9861b3b3677d5c78d57bb5469dff80f8acb977e",
+    "BOM.tsv": "c5c145ae8175f17745c0a52471e490c6edeaea169f69dcb9fd6b5d6589f65347",
+    "CPL.tsv": "4d5b8d335fb8469fd84792ad72719f2f4d4c54f443989dafe2205a1ff9b15ec1",
+    "Gerber.zip": "2c598e94fb06d53bccd17c4602fe91b857ef3cb2d0d2ed3fd5cdfb5c8e0be5cd",
+    "EDA.png": "703259cc166c147962e9f6ffa1be71d1c5de3ff31ffa50da60dba2522d2f4505"
+  }
+}

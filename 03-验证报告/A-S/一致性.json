@@ -1,0 +1,47 @@
+{
+  "variant": "A-S",
+  "native_drc_from_record": {
+    "sch": true,
+    "pcb": true
+  },
+  "board": "TraceKey-A-S",
+  "native_comparison": "INCONCLUSIVE: UUID call returned empty PCB networks; file call failed. See netDiff.json and fileDiff-failed.json.",
+  "independent_pin_check": "PASS",
+  "sources": [
+    "spec",
+    "esch2",
+    "SCH.net",
+    "PCB.net",
+    "IPC-D-356A",
+    "FlyingProbe"
+  ],
+  "pin_count": 26,
+  "net_count": 7,
+  "component_count": 10,
+  "compared_fields": [
+    "Unique ID",
+    "Channel ID",
+    "Value",
+    "Device",
+    "Symbol",
+    "Footprint",
+    "FootprintName",
+    "DeviceName",
+    "Manufacturer",
+    "Manufacturer Part",
+    "LCSC Candidate",
+    "Convert to PCB",
+    "Add into BOM"
+  ],
+  "matched_placements": 10,
+  "paste_openings": 18,
+  "pth": 8,
+  "vias": 1,
+  "traces": 51,
+  "arcs": 0,
+  "off_angle": 0,
+  "min_clearance_mm": 0.5315,
+  "min_edge_mm": 2.137,
+  "board_code": "101",
+  "r5_ohms": 3300.0
+}

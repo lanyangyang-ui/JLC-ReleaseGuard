@@ -1,0 +1,632 @@
+{
+    "version": "2.0.0",
+    "projectId": "b4c1c91eee8d514ca63545ebe9ba4a6e72e57ff1d795bbb2eda1300796e3dd8d",
+    "components": {
+        "tk41cfe60f269b3d2c": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "183e4d3585f624de24e36a4a2ff3758e",
+                "Footprint": "b7e9fdf0e433e5d75f146f15ef6732f2",
+                "PCB Layer": "Default",
+                "Symbol": "95fabdc009bd7af673e19c09ccc6f601",
+                "Designator": "J1",
+                "Value": "1x8",
+                "Name": "1x8",
+                "Unique ID": "tk41cfe60f269b3d2c",
+                "Manufacturer": "JMEconn",
+                "Manufacturer Part": "2.54x2.5 1x8P PA6.0 PC3.0 L11.6",
+                "LCSC Candidate": "C55829679",
+                "Group ID": "",
+                "Channel ID": "$1I1",
+                "Reuse Block": "",
+                "DeviceName": "TK-HEADER-1x8",
+                "FootprintName": "TK-HDR-1X8-254"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "3",
+                    "number": "3",
+                    "net": "ID2",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "4",
+                    "number": "4",
+                    "net": "ID1",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "5",
+                    "number": "5",
+                    "net": "ID0",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "6": {
+                    "name": "6",
+                    "number": "6",
+                    "net": "SKU",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "6"
+                    }
+                },
+                "7": {
+                    "name": "7",
+                    "number": "7",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "7"
+                    }
+                },
+                "8": {
+                    "name": "8",
+                    "number": "8",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "8"
+                    }
+                }
+            }
+        },
+        "tk5df126f50ccba183": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "9bd53506fb704f8ca856308c99cae13f",
+                "Footprint": "d49ec0d38755ddd927e71d00b508778c",
+                "PCB Layer": "Default",
+                "Symbol": "d204dd215919e6c84a7f459da568aa91",
+                "Designator": "R1",
+                "Value": "1k",
+                "Name": "1k",
+                "Unique ID": "tk5df126f50ccba183",
+                "Tolerance": "1%",
+                "Manufacturer": "UNI-ROYAL",
+                "Manufacturer Part": "0805W8F1001T5E",
+                "LCSC Candidate": "C17513",
+                "Group ID": "",
+                "Channel ID": "$1I2",
+                "Reuse Block": "",
+                "DeviceName": "TK-RES-1k",
+                "FootprintName": "TK-R0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "ID2",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "tk51ad7ab137fbce6c": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "9bd53506fb704f8ca856308c99cae13f",
+                "Footprint": "d49ec0d38755ddd927e71d00b508778c",
+                "PCB Layer": "Default",
+                "Symbol": "d204dd215919e6c84a7f459da568aa91",
+                "Designator": "R2",
+                "Value": "1k",
+                "Name": "1k",
+                "Unique ID": "tk51ad7ab137fbce6c",
+                "Tolerance": "1%",
+                "Manufacturer": "UNI-ROYAL",
+                "Manufacturer Part": "0805W8F1001T5E",
+                "LCSC Candidate": "C17513",
+                "Group ID": "",
+                "Channel ID": "$1I3",
+                "Reuse Block": "",
+                "DeviceName": "TK-RES-1k",
+                "FootprintName": "TK-R0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "ID1",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "tk3f83d72e60941645": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "9bd53506fb704f8ca856308c99cae13f",
+                "Footprint": "d49ec0d38755ddd927e71d00b508778c",
+                "PCB Layer": "Default",
+                "Symbol": "d204dd215919e6c84a7f459da568aa91",
+                "Designator": "R3",
+                "Value": "1k",
+                "Name": "1k",
+                "Unique ID": "tk3f83d72e60941645",
+                "Tolerance": "1%",
+                "Manufacturer": "UNI-ROYAL",
+                "Manufacturer Part": "0805W8F1001T5E",
+                "LCSC Candidate": "C17513",
+                "Group ID": "",
+                "Channel ID": "$1I4",
+                "Reuse Block": "",
+                "DeviceName": "TK-RES-1k",
+                "FootprintName": "TK-R0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "ID0",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "tk76194b704caf3419": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "f7ed6bb469267bc08e21690859dd2b76",
+                "Footprint": "d49ec0d38755ddd927e71d00b508778c",
+                "PCB Layer": "Default",
+                "Symbol": "d204dd215919e6c84a7f459da568aa91",
+                "Designator": "R4",
+                "Value": "10k",
+                "Name": "10k",
+                "Unique ID": "tk76194b704caf3419",
+                "Tolerance": "1%",
+                "Manufacturer": "UNI-ROYAL",
+                "Manufacturer Part": "0805W8F1002T5E",
+                "LCSC Candidate": "C38522",
+                "Group ID": "",
+                "Channel ID": "$1I5",
+                "Reuse Block": "",
+                "DeviceName": "TK-RES-10k",
+                "FootprintName": "TK-R0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "SKU",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "tked9018267a0310cf": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "50b44b14a8ee72e89c30ab307fd8de6e",
+                "Footprint": "d49ec0d38755ddd927e71d00b508778c",
+                "PCB Layer": "Default",
+                "Symbol": "d204dd215919e6c84a7f459da568aa91",
+                "Designator": "R5",
+                "Value": "15.0k",
+                "Name": "15.0k",
+                "Unique ID": "tked9018267a0310cf",
+                "Tolerance": "1%",
+                "Manufacturer": "UNI-ROYAL",
+                "Manufacturer Part": "0805W8F1502T5E",
+                "LCSC Candidate": "C17475",
+                "Group ID": "",
+                "Channel ID": "$1I6",
+                "Reuse Block": "",
+                "DeviceName": "TK-RES-15.0k",
+                "FootprintName": "TK-R0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "SKU",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "tk055dac31bccb6029": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "3042ac80bc97f5703442586626a7167a",
+                "Footprint": "3ee4d9638d55693f007a4b6dbb3d2a4e",
+                "PCB Layer": "Default",
+                "Symbol": "b70d305db176d4467a7c45caaab9f0d0",
+                "Designator": "C2",
+                "Value": "100nF",
+                "Name": "100nF",
+                "Unique ID": "tk055dac31bccb6029",
+                "Tolerance": "10%",
+                "Dielectric": "X7R",
+                "Manufacturer": "Samsung Electro-Mechanics",
+                "Manufacturer Part": "CL21B104KBCNNNC",
+                "LCSC Candidate": "C1711",
+                "Group ID": "",
+                "Channel ID": "$1I7",
+                "Reuse Block": "",
+                "DeviceName": "TK-CAP-100nF",
+                "FootprintName": "TK-C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "SKU",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "tke7cb5584c4a2b6a4": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "3042ac80bc97f5703442586626a7167a",
+                "Footprint": "3ee4d9638d55693f007a4b6dbb3d2a4e",
+                "PCB Layer": "Default",
+                "Symbol": "b70d305db176d4467a7c45caaab9f0d0",
+                "Designator": "C1",
+                "Value": "100nF",
+                "Name": "100nF",
+                "Unique ID": "tke7cb5584c4a2b6a4",
+                "Tolerance": "10%",
+                "Dielectric": "X7R",
+                "Manufacturer": "Samsung Electro-Mechanics",
+                "Manufacturer Part": "CL21B104KBCNNNC",
+                "LCSC Candidate": "C1711",
+                "Group ID": "",
+                "Channel ID": "$1I8",
+                "Reuse Block": "",
+                "DeviceName": "TK-CAP-100nF",
+                "FootprintName": "TK-C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "tk413cfe4fdb7de2dd": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "3a0fb816371cc0181600af59ac4c0490",
+                "Footprint": "b3f2d0ac405e2de4af44edd76d80fbb5",
+                "PCB Layer": "Default",
+                "Symbol": "045524c071321a76055862396bc76bd2",
+                "Designator": "D1",
+                "Value": "RED",
+                "Name": "RED",
+                "Unique ID": "tk413cfe4fdb7de2dd",
+                "Manufacturer": "Kingbright",
+                "Manufacturer Part": "APT2012SURCK",
+                "LCSC Candidate": "C5875730",
+                "Group ID": "",
+                "Channel ID": "$1I9",
+                "Reuse Block": "",
+                "DeviceName": "TK-LED-RED",
+                "FootprintName": "TK-LED0805-K1"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "K",
+                    "number": "1",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "A",
+                    "number": "2",
+                    "net": "LED_A",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "tkb94cb41fa2518f50": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "9bd53506fb704f8ca856308c99cae13f",
+                "Footprint": "d49ec0d38755ddd927e71d00b508778c",
+                "PCB Layer": "Default",
+                "Symbol": "d204dd215919e6c84a7f459da568aa91",
+                "Designator": "R6",
+                "Value": "1k",
+                "Name": "1k",
+                "Unique ID": "tkb94cb41fa2518f50",
+                "Tolerance": "1%",
+                "Manufacturer": "UNI-ROYAL",
+                "Manufacturer Part": "0805W8F1001T5E",
+                "LCSC Candidate": "C17513",
+                "Group ID": "",
+                "Channel ID": "$1I10",
+                "Reuse Block": "",
+                "DeviceName": "TK-RES-1k",
+                "FootprintName": "TK-R0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "LED_A",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "GND": {
+                "net": "GND",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "3V3": {
+                "net": "3V3",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ID2": {
+                "net": "ID2",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ID1": {
+                "net": "ID1",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ID0": {
+                "net": "ID0",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SKU": {
+                "net": "SKU",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "LED_A": {
+                "net": "LED_A",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {},
+    "differentialPairGroups": {}
+}

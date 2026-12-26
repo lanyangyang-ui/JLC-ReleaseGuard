@@ -1,0 +1,75 @@
+{
+  "ready": true,
+  "state": "ready",
+  "boards": [
+    {
+      "pcb": {
+        "itemType": "PCB",
+        "uuid": "8b204925d7e6eead",
+        "name": "PCB1",
+        "parentProjectUuid": "5c05737222a5419493055ec5c92ead02795c3042815466076fe64324194ddf78",
+        "parentBoardName": "TraceKey-A-S"
+      },
+      "uuid": "951d905ab2b3f8e4",
+      "name": "TraceKey-A-S",
+      "zIndex": 1,
+      "schematic": {
+        "itemType": "Schematic",
+        "uuid": "e6bf41e1798c09d8",
+        "page": [
+          {
+            "itemType": "Schematic Page",
+            "uuid": "ec3d7035ba994bc7",
+            "name": "P1",
+            "parentSchematicUuid": "e6bf41e1798c09d8",
+            "showTitleBlock": true,
+            "titleBlockData": {}
+          }
+        ],
+        "parentProjectUuid": "5c05737222a5419493055ec5c92ead02795c3042815466076fe64324194ddf78",
+        "parentBoardName": "TraceKey-A-S",
+        "name": "Schematic1"
+      },
+      "parentProjectUuid": "5c05737222a5419493055ec5c92ead02795c3042815466076fe64324194ddf78",
+      "itemType": "Board"
+    }
+  ],
+  "pcbs": [
+    {
+      "itemType": "PCB",
+      "uuid": "8b204925d7e6eead",
+      "name": "PCB1",
+      "parentProjectUuid": "5c05737222a5419493055ec5c92ead02795c3042815466076fe64324194ddf78",
+      "parentBoardName": "TraceKey-A-S"
+    }
+  ],
+  "schematics": [
+    {
+      "itemType": "Schematic",
+      "uuid": "e6bf41e1798c09d8",
+      "page": [
+        {
+          "itemType": "Schematic Page",
+          "uuid": "ec3d7035ba994bc7",
+          "name": "P1",
+          "parentSchematicUuid": "e6bf41e1798c09d8",
+          "showTitleBlock": true,
+          "titleBlockData": {}
+        }
+      ],
+      "parentProjectUuid": "5c05737222a5419493055ec5c92ead02795c3042815466076fe64324194ddf78",
+      "parentBoardName": "TraceKey-A-S",
+      "name": "Schematic1"
+    }
+  ],
+  "pages": [
+    {
+      "titleBlockData": {},
+      "showTitleBlock": true,
+      "itemType": "Schematic Page",
+      "uuid": "ec3d7035ba994bc7",
+      "name": "P1",
+      "parentSchematicUuid": "e6bf41e1798c09d8"
+    }
+  ]
+}
