@@ -1,6 +1,0 @@
-# Preserve native EDA records, UTF-16 tables and all checksummed exports byte for byte.
-* -text
-*.png binary
-*.pdf binary
-*.zip binary
-*.tsv binary
