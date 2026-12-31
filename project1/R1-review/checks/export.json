@@ -1,0 +1,103 @@
+{
+  "pcb": "068ac869adae9cd9",
+  "sch": "a206ff00aa8ff3a7",
+  "args": [
+    "project1-R1",
+    false,
+    "mm",
+    {
+      "integerNumber": 4,
+      "decimalNumber": 5
+    },
+    {
+      "metallicDrillingInformation": true,
+      "nonMetallicDrillingInformation": true,
+      "drillTable": true,
+      "flyingProbeTestingFile": true
+    }
+  ],
+  "files": {
+    "project1-SCH.net": {
+      "size": 62801,
+      "original": "project1-SCH.net"
+    },
+    "project1-P1-P4.zip": {
+      "size": 3244016,
+      "original": "project1-R1.zip"
+    },
+    "project1-R1-Gerber.zip": {
+      "size": 106062,
+      "original": "project1-R1"
+    },
+    "project1-R1-BOM.tsv": {
+      "size": 4802,
+      "original": "project1-R1-BOM.csv"
+    },
+    "project1-R1-CPL.tsv": {
+      "size": 21794,
+      "original": "project1-R1-CPL"
+    },
+    "project1-R1-IPC.ipc": {
+      "size": 25166,
+      "original": "project1-R1-IPC.356a"
+    },
+    "project1-PCB.net": {
+      "size": 63098,
+      "original": "project1-PCB.net"
+    }
+  },
+  "ok": true,
+  "rat": {
+    "items": [],
+    "hasMore": false,
+    "total": 0
+  },
+  "flush": {
+    "waitedMs": 0,
+    "pendingDocs": []
+  },
+  "list": [
+    {
+      "name": "project1-P1-P4.zip",
+      "isDirectory": false,
+      "fullPath": "C:\\EDA\\project1\\R1-review\\project1-P1-P4.zip",
+      "relativePath": ""
+    },
+    {
+      "name": "project1-PCB.net",
+      "isDirectory": false,
+      "fullPath": "C:\\EDA\\project1\\R1-review\\project1-PCB.net",
+      "relativePath": ""
+    },
+    {
+      "name": "project1-R1-BOM.tsv",
+      "isDirectory": false,
+      "fullPath": "C:\\EDA\\project1\\R1-review\\project1-R1-BOM.tsv",
+      "relativePath": ""
+    },
+    {
+      "name": "project1-R1-CPL.tsv",
+      "isDirectory": false,
+      "fullPath": "C:\\EDA\\project1\\R1-review\\project1-R1-CPL.tsv",
+      "relativePath": ""
+    },
+    {
+      "name": "project1-R1-Gerber.zip",
+      "isDirectory": false,
+      "fullPath": "C:\\EDA\\project1\\R1-review\\project1-R1-Gerber.zip",
+      "relativePath": ""
+    },
+    {
+      "name": "project1-R1-IPC.ipc",
+      "isDirectory": false,
+      "fullPath": "C:\\EDA\\project1\\R1-review\\project1-R1-IPC.ipc",
+      "relativePath": ""
+    },
+    {
+      "name": "project1-SCH.net",
+      "isDirectory": false,
+      "fullPath": "C:\\EDA\\project1\\R1-review\\project1-SCH.net",
+      "relativePath": ""
+    }
+  ]
+}

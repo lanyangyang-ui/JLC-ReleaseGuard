@@ -1,0 +1,75 @@
+{
+  "outer_mm": [
+    90,
+    60
+  ],
+  "npth": [
+    [
+      5.0,
+      5.0,
+      3.2
+    ],
+    [
+      85.0,
+      5.0,
+      3.2
+    ],
+    [
+      85.0,
+      55.0,
+      3.2
+    ],
+    [
+      5.0,
+      55.0,
+      3.2
+    ]
+  ],
+  "pth_count_including_via": 74,
+  "via_count": 49,
+  "BOM_rows": 30,
+  "BOM_expanded": 55,
+  "CPL_verified": 55,
+  "IPC_pads": 182,
+  "IPC_via_count": 49,
+  "pin_counts": {
+    "project1-SCH.net": 148,
+    "project1-PCB.net": 148
+  },
+  "net_count": 34,
+  "unassigned_pins": 34,
+  "connected_pin_count": 148,
+  "four_copper_layers": [
+    "GTL",
+    "G1",
+    "G2",
+    "GBL"
+  ],
+  "traces_readback": 232,
+  "opens": [],
+  "shorts": [],
+  "windows_mil": {
+    "A1": [
+      30.0,
+      30.0,
+      30.0
+    ],
+    "A2": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "B1": [
+      12.0,
+      12.0,
+      12.0
+    ],
+    "B2": [
+      30.0,
+      30.0,
+      30.0
+    ]
+  },
+  "ground_window_mm2": 24.0,
+  "method": "Independent parsing of the exported files. Copper flashed at PTH centers; drill centers connect planar components. Not an annular-ring, thermal, signal-integrity, impedance or fabrication qualification."
+}

@@ -1,0 +1,26 @@
+{
+  "task_cli_sessions": [
+    {
+      "sessionId": "74fb0046-7571-4197-a8bd-2a4147fd4637",
+      "status": "closed",
+      "purpose": "创建空工程"
+    },
+    {
+      "sessionId": "f7edd1c0-d7a2-416c-a8b2-13fd2981fcef",
+      "status": "closed",
+      "purpose": "绘制、检查、导出"
+    },
+    {
+      "sessionId": "99685184-5d68-4a45-90e6-0dd0aba3001f",
+      "status": "closed",
+      "purpose": "首次冷重开，工程未就绪，未修改"
+    },
+    {
+      "sessionId": "c777ae4d-1830-42cb-9d26-625a4284f2b5",
+      "status": "closed",
+      "purpose": "离线副本冷重开复验"
+    }
+  ],
+  "user_session_alive": true,
+  "post_close_hashes_match": true
+}

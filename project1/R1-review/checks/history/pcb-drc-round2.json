@@ -1,0 +1,204 @@
+{
+  "ExitCode": 0,
+  "Output": {
+    "ok": true,
+    "value": {
+      "state": "failed",
+      "totalCount": 8,
+      "failedItems": 0,
+      "violations": [
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2569.6929999999998,
+            "y": 1987.0055
+          },
+          "obj1": "998967f0684096a9",
+          "obj1Type": "Device",
+          "obj2": "29f4fcdcfd5b132e",
+          "obj2Type": "Device",
+          "explanation": "otherClearance",
+          "minDistance": 0,
+          "clearance": 0.3937,
+          "globalIndex": "err61"
+        },
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2498.933,
+            "y": 2195.63
+          },
+          "obj1": "c71efc8ea5f95f6c",
+          "obj1Type": "Device",
+          "obj2": "1785bec7ddf8fa7c",
+          "obj2Type": "Device",
+          "explanation": "otherClearance",
+          "minDistance": 0,
+          "clearance": 0.3937,
+          "globalIndex": "err62"
+        },
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 3354,
+            "y": 1996
+          },
+          "obj1": "e7c61f301b5f031b",
+          "obj1Type": "Device",
+          "obj2": "58e4e41441b5c6c6",
+          "obj2Type": "Device",
+          "explanation": "otherClearance",
+          "minDistance": 0,
+          "clearance": 0.3937,
+          "globalIndex": "err63"
+        },
+        {
+          "ruleName": "copperThickness1oz",
+          "errorType": "Safe Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 3297.924358378893,
+            "y": 2089.37
+          },
+          "obj1": "e7c61f301b5f031be9",
+          "obj1Type": "TH Pad",
+          "obj2": "58e4e41441b5c6c6e6",
+          "obj2Type": "TH Pad",
+          "explanation": "copperThickness1oz",
+          "minDistance": 0,
+          "clearance": 0.59843,
+          "globalIndex": "err64"
+        },
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            12
+          ],
+          "position": {
+            "x": 3319.432241204937,
+            "y": 2069.432241204937
+          },
+          "obj1": "e7c61f301b5f031be9",
+          "obj1Type": "Hole",
+          "obj2": "58e4e41441b5c6c6e6",
+          "obj2Type": "Hole",
+          "explanation": "otherClearance",
+          "minDistance": 0.7718678118654468,
+          "clearance": 1.1811,
+          "globalIndex": "err65"
+        },
+        {
+          "ruleName": "copperThickness1oz",
+          "errorType": "Safe Spacing",
+          "layerIds": [
+            1,
+            12
+          ],
+          "position": {
+            "x": 3312.0922171579505,
+            "y": 2089.37
+          },
+          "obj1": "e7c61f301b5f031be9",
+          "obj1Type": "TH Pad",
+          "obj2": "58e4e41441b5c6c6e6",
+          "obj2Type": "Hole",
+          "explanation": "copperThickness1oz",
+          "minDistance": 0,
+          "clearance": 0.6929000000000001,
+          "globalIndex": "err66"
+        },
+        {
+          "ruleName": "copperThickness1oz",
+          "errorType": "Safe Spacing",
+          "layerIds": [
+            12,
+            1
+          ],
+          "position": {
+            "x": 3313.66564766875,
+            "y": 2063.66564766875
+          },
+          "obj1": "e7c61f301b5f031be9",
+          "obj1Type": "Hole",
+          "obj2": "58e4e41441b5c6c6e6",
+          "obj2Type": "TH Pad",
+          "explanation": "copperThickness1oz",
+          "minDistance": 0,
+          "clearance": 0.6929000000000001,
+          "globalIndex": "err67"
+        },
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            12
+          ],
+          "position": {
+            "x": 3319.432241204937,
+            "y": 2130.567758795063
+          },
+          "obj1": "e7c61f301b5f031be10",
+          "obj1Type": "Hole",
+          "obj2": "58e4e41441b5c6c6e6",
+          "obj2Type": "Hole",
+          "explanation": "otherClearance",
+          "minDistance": 0.7718678118654468,
+          "clearance": 1.1811,
+          "globalIndex": "err68"
+        }
+      ],
+      "checkedAt": 1798728576087,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 4
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "logs": [],
+    "durationMs": 1099
+  }
+}

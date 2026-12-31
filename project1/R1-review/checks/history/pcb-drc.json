@@ -1,0 +1,320 @@
+{
+  "ExitCode": 0,
+  "Output": {
+    "ok": true,
+    "value": {
+      "state": "failed",
+      "totalCount": 15,
+      "failedItems": 0,
+      "violations": [
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2760.88475,
+            "y": 1427.046
+          },
+          "obj1": "f7b1af95b52017c2",
+          "obj1Type": "Device",
+          "obj2": "2e916e68120a6b60",
+          "obj2Type": "Device",
+          "explanation": "otherClearance",
+          "minDistance": 0.28725000000002865,
+          "clearance": 0.3937,
+          "globalIndex": "err11"
+        },
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2619.6929999999998,
+            "y": 2055.63
+          },
+          "obj1": "c71efc8ea5f95f6c",
+          "obj1Type": "Device",
+          "obj2": "998967f0684096a9",
+          "obj2Type": "Device",
+          "explanation": "otherClearance",
+          "minDistance": 0,
+          "clearance": 0.3937,
+          "globalIndex": "err12"
+        },
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2598.933,
+            "y": 2055.63
+          },
+          "obj1": "c71efc8ea5f95f6c",
+          "obj1Type": "Device",
+          "obj2": "2df9f241f3d7aa8c",
+          "obj2Type": "Device",
+          "explanation": "otherClearance",
+          "minDistance": 0,
+          "clearance": 0.3937,
+          "globalIndex": "err13"
+        },
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2598.933,
+            "y": 2055.63
+          },
+          "obj1": "c71efc8ea5f95f6c",
+          "obj1Type": "Device",
+          "obj2": "1785bec7ddf8fa7c",
+          "obj2Type": "Device",
+          "explanation": "otherClearance",
+          "minDistance": 0,
+          "clearance": 0.3937,
+          "globalIndex": "err14"
+        },
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2598.933,
+            "y": 2055.63
+          },
+          "obj1": "c71efc8ea5f95f6c",
+          "obj1Type": "Device",
+          "obj2": "58e4e41441b5c6c6",
+          "obj2Type": "Device",
+          "explanation": "otherClearance",
+          "minDistance": 0,
+          "clearance": 0.3937,
+          "globalIndex": "err15"
+        },
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2609.8250000000003,
+            "y": 1377.37
+          },
+          "obj1": "fd8c57d67d567ea4",
+          "obj1Type": "Device",
+          "obj2": "2e916e68120a6b60",
+          "obj2Type": "Device",
+          "explanation": "otherClearance",
+          "minDistance": 0,
+          "clearance": 0.3937,
+          "globalIndex": "err16"
+        },
+        {
+          "ruleName": "otherClearance",
+          "errorType": "Other Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2609.8250000000003,
+            "y": 1177.37
+          },
+          "obj1": "a9e250731f6c8310",
+          "obj1Type": "Device",
+          "obj2": "2e916e68120a6b60",
+          "obj2Type": "Device",
+          "explanation": "otherClearance",
+          "minDistance": 0,
+          "clearance": 0.3937,
+          "globalIndex": "err17"
+        },
+        {
+          "ruleName": "copperThickness1oz",
+          "errorType": "Safe Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2678.175,
+            "y": 1402.362
+          },
+          "obj1": "fd8c57d67d567ea4e12",
+          "obj1Type": "SMD Pad",
+          "obj2": "2e916e68120a6b60e5",
+          "obj2Type": "SMD Pad",
+          "explanation": "copperThickness1oz",
+          "minDistance": 0,
+          "clearance": 0.59843,
+          "globalIndex": "err18"
+        },
+        {
+          "ruleName": "copperThickness1oz",
+          "errorType": "Safe Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2655.905,
+            "y": 1189.37
+          },
+          "obj1": "a9e250731f6c8310e12",
+          "obj1Type": "SMD Pad",
+          "obj2": "2e916e68120a6b60e3",
+          "obj2Type": "SMD Pad",
+          "explanation": "copperThickness1oz",
+          "minDistance": 0,
+          "clearance": 0.59843,
+          "globalIndex": "err19"
+        },
+        {
+          "ruleName": "copperThickness1oz",
+          "errorType": "Safe Spacing",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2730.521083713475,
+            "y": 2076.575
+          },
+          "obj1": "998967f0684096a9e15",
+          "obj1Type": "SMD Pad",
+          "obj2": "c71efc8ea5f95f6ce13",
+          "obj2Type": "TH Pad",
+          "explanation": "copperThickness1oz",
+          "minDistance": 0,
+          "clearance": 0.59843,
+          "globalIndex": "err20"
+        },
+        {
+          "ruleName": "copperThickness1oz",
+          "errorType": "Safe Spacing",
+          "layerIds": [
+            1,
+            12
+          ],
+          "position": {
+            "x": 2751.5700000000006,
+            "y": 2077.4605
+          },
+          "obj1": "998967f0684096a9e15",
+          "obj1Type": "SMD Pad",
+          "obj2": "c71efc8ea5f95f6ce13",
+          "obj2Type": "Hole",
+          "explanation": "copperThickness1oz",
+          "minDistance": 0.17709999999999582,
+          "clearance": 0.6929000000000001,
+          "globalIndex": "err21"
+        },
+        {
+          "ruleName": "Common",
+          "errorType": "No Connection",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2632.96,
+            "y": 1400
+          },
+          "obj1": "fd8c57d67d567ea4e13",
+          "obj1Type": "SMD Pad",
+          "explanation": "Common",
+          "globalIndex": "err22"
+        },
+        {
+          "ruleName": "Common",
+          "errorType": "No Connection",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2667.04,
+            "y": 1400
+          },
+          "obj1": "fd8c57d67d567ea4e12",
+          "obj1Type": "SMD Pad",
+          "explanation": "Common",
+          "globalIndex": "err23"
+        },
+        {
+          "ruleName": "Common",
+          "errorType": "No Connection",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2632.96,
+            "y": 1200
+          },
+          "obj1": "a9e250731f6c8310e13",
+          "obj1Type": "SMD Pad",
+          "explanation": "Common",
+          "globalIndex": "err24"
+        },
+        {
+          "ruleName": "Common",
+          "errorType": "No Connection",
+          "layerIds": [
+            1
+          ],
+          "position": {
+            "x": 2667.04,
+            "y": 1200
+          },
+          "obj1": "a9e250731f6c8310e12",
+          "obj1Type": "SMD Pad",
+          "explanation": "Common",
+          "globalIndex": "err25"
+        }
+      ],
+      "checkedAt": 1798728334953,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 4
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 2
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "logs": [],
+    "durationMs": 1389
+  }
+}

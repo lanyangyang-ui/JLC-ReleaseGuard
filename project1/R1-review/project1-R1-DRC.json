@@ -1,0 +1,350 @@
+{
+  "project": "project1",
+  "board": "RG-02",
+  "revision": "R1",
+  "client": {
+    "endpoint": "JLCEDAPro70271c3a",
+    "connected": true,
+    "bridgeVersion": "4.1.148.7025a4ca",
+    "versionMatch": true,
+    "resultChannel": true
+  },
+  "scope": "Engineering review only, not for production",
+  "SCH": {
+    "strict": true,
+    "violations": []
+  },
+  "PCB": {
+    "strict": true,
+    "ratlines": {
+      "items": [],
+      "hasMore": false,
+      "total": 0
+    },
+    "detailed": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1798731995050,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "template": "JLCPCB Capability(Two Layers Board)",
+    "ruleDetails": "pcb-rule.json"
+  },
+  "unresolved": {
+    "format_validate": {
+      "PCB1": {
+        "error": 82,
+        "warning": 0,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 16,
+          "SCHEMA_TYPE": 65,
+          "SCHEMA_PATTERN": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "P1": {
+        "error": 14,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 14,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "P2": {
+        "error": 12,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 12,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "P3": {
+        "error": 20,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 20,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      },
+      "P4": {
+        "error": 18,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 18,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    "physical_stackup": "Editor default, not fab approved. Verify thickness, material and copper weights with manufacturer.",
+    "procurement": "TP1..5 are library test fixtures, not approved LCSC purchase codes."
+  },
+  "cold_reopen": {
+    "mode": "OFFLINE",
+    "schematic": true,
+    "schematic_violations": [],
+    "pcb": true,
+    "pcb_details": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1798732547924,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "ratlines": {
+      "items": [],
+      "hasMore": false,
+      "total": 0
+    },
+    "parts": 55,
+    "lines": 232,
+    "vias": 49,
+    "fills": 3,
+    "stackup": {
+      "layers": [
+        {
+          "layerId": 3,
+          "layerName": "Top Silkscreen Layer",
+          "layerType": "TOP_SILK",
+          "kind": "other",
+          "material": null,
+          "thickness": 0,
+          "permittivity": 0,
+          "lossTangent": 0,
+          "isKeepIsland": true,
+          "zIndex": 1
+        },
+        {
+          "layerId": 7,
+          "layerName": "Top Paste Mask Layer",
+          "layerType": "TOP_PASTE_MASK",
+          "kind": "other",
+          "material": null,
+          "thickness": 0,
+          "permittivity": 0,
+          "lossTangent": 0,
+          "isKeepIsland": true,
+          "zIndex": 2
+        },
+        {
+          "layerId": 5,
+          "layerName": "Top Solder Mask Layer",
+          "layerType": "TOP_SOLDER_MASK",
+          "kind": "other",
+          "material": "",
+          "thickness": 0.394,
+          "permittivity": 3.3,
+          "lossTangent": 0.02,
+          "isKeepIsland": true,
+          "zIndex": 3
+        },
+        {
+          "layerId": 1,
+          "layerName": "Top Layer",
+          "layerType": "TOP",
+          "kind": "copper",
+          "material": null,
+          "thickness": 1.379,
+          "permittivity": 0,
+          "lossTangent": 0,
+          "isKeepIsland": true,
+          "zIndex": 1000
+        },
+        {
+          "layerId": 361,
+          "layerName": "Dielectric1",
+          "layerType": "SUBSTRATE",
+          "kind": "dielectric",
+          "material": "FR4",
+          "thickness": 59.449,
+          "permittivity": 4.5,
+          "lossTangent": 0,
+          "isKeepIsland": true,
+          "zIndex": 1001
+        },
+        {
+          "layerId": 15,
+          "layerName": "Inner1",
+          "layerType": "SIGNAL",
+          "kind": "copper",
+          "material": null,
+          "thickness": 1.37795,
+          "permittivity": 0,
+          "lossTangent": 0,
+          "isKeepIsland": true,
+          "zIndex": 1001
+        },
+        {
+          "layerId": 362,
+          "layerName": "Dielectric2",
+          "layerType": "SUBSTRATE",
+          "kind": "dielectric",
+          "material": "PP",
+          "thickness": 0.46528272727272724,
+          "permittivity": 4.5,
+          "lossTangent": 0,
+          "isKeepIsland": true,
+          "zIndex": 1002
+        },
+        {
+          "layerId": 16,
+          "layerName": "Inner2",
+          "layerType": "SIGNAL",
+          "kind": "copper",
+          "material": null,
+          "thickness": 1.37795,
+          "permittivity": 0,
+          "lossTangent": 0,
+          "isKeepIsland": true,
+          "zIndex": 1003
+        },
+        {
+          "layerId": 363,
+          "layerName": "Dielectric3",
+          "layerType": "SUBSTRATE",
+          "kind": "dielectric",
+          "material": "PP",
+          "thickness": 0.46528272727272724,
+          "permittivity": 4.5,
+          "lossTangent": 0,
+          "isKeepIsland": true,
+          "zIndex": 1004
+        },
+        {
+          "layerId": 2,
+          "layerName": "Bottom Layer",
+          "layerType": "BOTTOM",
+          "kind": "copper",
+          "material": null,
+          "thickness": 1.3779999999999997,
+          "permittivity": 0,
+          "lossTangent": 0,
+          "isKeepIsland": true,
+          "zIndex": 9000
+        },
+        {
+          "layerId": 6,
+          "layerName": "Bottom Solder Mask Layer",
+          "layerType": "BOT_SOLDER_MASK",
+          "kind": "other",
+          "material": "",
+          "thickness": 0.394,
+          "permittivity": 3.3,
+          "lossTangent": 0.02,
+          "isKeepIsland": true,
+          "zIndex": 10000
+        },
+        {
+          "layerId": 8,
+          "layerName": "Bottom Paste Mask Layer",
+          "layerType": "BOT_PASTE_MASK",
+          "kind": "other",
+          "material": null,
+          "thickness": 0,
+          "permittivity": 0,
+          "lossTangent": 0,
+          "isKeepIsland": true,
+          "zIndex": 10001
+        },
+        {
+          "layerId": 4,
+          "layerName": "Bottom Silkscreen Layer",
+          "layerType": "BOT_SILK",
+          "kind": "other",
+          "material": null,
+          "thickness": 0,
+          "permittivity": 0,
+          "lossTangent": 0,
+          "isKeepIsland": true,
+          "zIndex": 10002
+        }
+      ],
+      "totalThickness": 66.68046545454546,
+      "unit": "mil"
+    },
+    "persist": {
+      "ok": true,
+      "value": {
+        "waitedMs": 0,
+        "pendingDocs": []
+      }
+    }
+  }
+}
