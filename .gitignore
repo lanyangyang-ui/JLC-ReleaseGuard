@@ -1,0 +1,5 @@
+
+# Generated video renders and local installs
+video/project1-demo-video/output/*.mp4
+video/project1-demo-video/node_modules/
+

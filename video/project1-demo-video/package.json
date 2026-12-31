@@ -1,0 +1,21 @@
+{
+  "name": "project1-demo-video",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio --no-open",
+    "build": "remotion render src/index.tsx Project1DemoVideo output/project1-demo-video.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.553",
+    "@remotion/player": "4.0.553",
+    "remotion": "4.0.553",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.0",
+    "@types/react-dom": "19.1.0",
+    "typescript": "5.8.3"
+  }
+}
