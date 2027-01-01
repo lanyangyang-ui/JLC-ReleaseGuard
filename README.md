@@ -6,6 +6,8 @@
 **对应立项：** [PCB 量产错版溯源与交付核验](#project-scope) · AI Agent 赛道  
 **当前进度：** project1 R1 已进入工程评审，暂不投板。下文为原始规划，交付状态以 R1 审查资料为准。
 
+**可运行测试：** [安装步骤、8 个案例和预期结果](tests/README.md) · [实测报告](tests/sample-result.json)。在仓库根目录运行 `python -X utf8 -B tests/run_cases.py`（Python 3.10+，仅标准库）。覆盖 R1 基准、3 个结构化工单分支和 4 项文件异常；不代表在线模型或完整 R2 验收。 [下载 R1 可运行测试案例 ZIP](tests/project1-R1-可运行测试案例.zip)
+
 **视频与源码：** [演示说明](video/README.md) · [Remotion 源码](video/project1-demo-video/)。仓库目前提供 v1。最新的 `项目演示视频-PR转场版.mp4`（约 97.4 MB，含背景音乐和交叉溶解转场）仅在本地，尚未上传。在源码目录依次运行 `npm ci`、`npm run build` 可生成基础视频，不含 Premiere 后期转场。
 
 原生 DRC 结论为已有记录回读，不是本次命令现场重跑。独立几何核验不能替代原生 DRC。异常为演示用例，不是客户事故；视频不代表已完成在线大模型推理。

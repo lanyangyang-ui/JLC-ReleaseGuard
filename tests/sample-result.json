@@ -1,0 +1,324 @@
+{
+  "scope": "offline R1 regression only; no model, live DRC or release",
+  "python": "3.15.2",
+  "archive": "project1-R1-工程审查包.zip",
+  "sha256": "07f5c7c9115b16c81b949639381dc88ac1b619d6fd2c4c45cfc84c71365a0aa1",
+  "track_mil": {
+    "A1": 30.0,
+    "A2": 16.0,
+    "B1": 12.0,
+    "B2": 30.0
+  },
+  "cases": {
+    "R1": {
+      "expected": {
+        "unmodified_delivery": {
+          "status": "CONTINUE",
+          "issues": []
+        },
+        "status": "REVIEW_ONLY",
+        "bom_rows": 30,
+        "bom_refs": 55,
+        "cpl_refs": 55,
+        "parts_match": true,
+        "track_mil": [
+          30,
+          16,
+          12,
+          30
+        ],
+        "R31": "120Ω",
+        "R41": "120Ω",
+        "U4_mm": [
+          34,
+          29
+        ],
+        "H3_mm": [
+          85,
+          55
+        ],
+        "recorded_drc_passed": true,
+        "format_errors": {
+          "PCB1": 82,
+          "P1": 14,
+          "P2": 12,
+          "P3": 20,
+          "P4": 18
+        },
+        "total_errors": 146,
+        "copper_ids": [
+          1,
+          15,
+          16,
+          2
+        ],
+        "template": "JLCPCB Capability(Two Layers Board)"
+      },
+      "actual": {
+        "status": "REVIEW_ONLY",
+        "bom_rows": 30,
+        "bom_refs": 55,
+        "cpl_refs": 55,
+        "parts_match": true,
+        "track_mil": [
+          30.0,
+          16.0,
+          12.0,
+          30.0
+        ],
+        "R31": "120Ω",
+        "R41": "120Ω",
+        "U4_mm": [
+          34.0,
+          29.0
+        ],
+        "H3_mm": [
+          85.0,
+          55.0
+        ],
+        "recorded_drc_passed": true,
+        "format_errors": {
+          "PCB1": 82,
+          "P1": 14,
+          "P2": 12,
+          "P3": 20,
+          "P4": 18
+        },
+        "total_errors": 146,
+        "copper_ids": [
+          1,
+          15,
+          16,
+          2
+        ],
+        "template": "JLCPCB Capability(Two Layers Board)",
+        "unmodified_delivery": {
+          "status": "CONTINUE",
+          "issues": []
+        }
+      },
+      "passed": true
+    },
+    "A01": {
+      "expected": {
+        "status": "CONTINUE",
+        "target": "R1",
+        "differences_mil": {}
+      },
+      "actual": {
+        "status": "CONTINUE",
+        "target": "R1",
+        "differences_mil": {}
+      },
+      "passed": true,
+      "order": {
+        "text": "上批售后返修 20 套，附原批 R1 签核。",
+        "purpose": "repair",
+        "batch": "DEMO-01",
+        "original_approval": {
+          "batch": "DEMO-01",
+          "approved": true,
+          "revision": "R1"
+        },
+        "no_superseding_order": true
+      }
+    },
+    "A02": {
+      "expected": {
+        "status": "BLOCK",
+        "target": "R2",
+        "differences_mil": {
+          "A1": {
+            "target": 16,
+            "measured": 30
+          },
+          "A2": {
+            "target": 30,
+            "measured": 16
+          }
+        }
+      },
+      "actual": {
+        "status": "BLOCK",
+        "target": "R2",
+        "differences_mil": {
+          "A1": {
+            "target": 16,
+            "measured": 30.0
+          },
+          "A2": {
+            "target": 30,
+            "measured": 16.0
+          }
+        }
+      },
+      "passed": true,
+      "order": {
+        "text": "本批新制 20 套，外包装沿用 R1 标签。",
+        "purpose": "new",
+        "packaging_label": "R1",
+        "no_superseding_order": true
+      }
+    },
+    "A03": {
+      "expected": {
+        "status": "CLARIFY",
+        "target": null,
+        "question": "这批是上批售后返修，还是新制？"
+      },
+      "actual": {
+        "status": "CLARIFY",
+        "target": null,
+        "question": "这批是上批售后返修，还是新制？"
+      },
+      "passed": true,
+      "order": {
+        "text": "同款再补 20 套。",
+        "purpose": null,
+        "no_superseding_order": true
+      }
+    },
+    "A15a": {
+      "expected": {
+        "status": "BLOCK",
+        "issues": [
+          {
+            "source": "bom",
+            "ref": "R31",
+            "field": "Value",
+            "from": "120Ω",
+            "to": "100Ω"
+          }
+        ]
+      },
+      "actual": {
+        "status": "BLOCK",
+        "issues": [
+          {
+            "source": "bom",
+            "ref": "R31",
+            "field": "Value",
+            "from": "120Ω",
+            "to": "100Ω"
+          }
+        ]
+      },
+      "passed": true
+    },
+    "A15b": {
+      "expected": {
+        "status": "BLOCK",
+        "issues": [
+          {
+            "source": "npth",
+            "ref": "H3",
+            "from_mm": [
+              85,
+              55
+            ],
+            "to_mm": [
+              84,
+              55
+            ],
+            "delta_mm": [
+              -1,
+              0
+            ]
+          }
+        ]
+      },
+      "actual": {
+        "status": "BLOCK",
+        "issues": [
+          {
+            "source": "npth",
+            "ref": "H3",
+            "from_mm": [
+              85.0,
+              55.0
+            ],
+            "to_mm": [
+              84.0,
+              55.0
+            ],
+            "delta_mm": [
+              -1.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "passed": true
+    },
+    "A15c": {
+      "expected": {
+        "status": "BLOCK",
+        "issues": [
+          {
+            "source": "bom",
+            "ref": "R41",
+            "change": "missing"
+          }
+        ]
+      },
+      "actual": {
+        "status": "BLOCK",
+        "issues": [
+          {
+            "source": "bom",
+            "ref": "R41",
+            "change": "missing"
+          }
+        ]
+      },
+      "passed": true
+    },
+    "A15d": {
+      "expected": {
+        "status": "BLOCK",
+        "issues": [
+          {
+            "source": "cpl",
+            "ref": "U4",
+            "from_mm": [
+              34,
+              29
+            ],
+            "to_mm": [
+              35,
+              29
+            ],
+            "delta_mm": [
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "actual": {
+        "status": "BLOCK",
+        "issues": [
+          {
+            "source": "cpl",
+            "ref": "U4",
+            "from_mm": [
+              34.0,
+              29.0
+            ],
+            "to_mm": [
+              35.0,
+              29.0
+            ],
+            "delta_mm": [
+              1.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "passed": true
+    }
+  },
+  "passed": 8,
+  "total": 8
+}

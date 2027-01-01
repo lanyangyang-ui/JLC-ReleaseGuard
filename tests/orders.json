@@ -1,0 +1,20 @@
+{
+  "A01": {
+    "text": "上批售后返修 20 套，附原批 R1 签核。",
+    "purpose": "repair",
+    "batch": "DEMO-01",
+    "original_approval": {"batch": "DEMO-01", "approved": true, "revision": "R1"},
+    "no_superseding_order": true
+  },
+  "A02": {
+    "text": "本批新制 20 套，外包装沿用 R1 标签。",
+    "purpose": "new",
+    "packaging_label": "R1",
+    "no_superseding_order": true
+  },
+  "A03": {
+    "text": "同款再补 20 套。",
+    "purpose": null,
+    "no_superseding_order": true
+  }
+}
