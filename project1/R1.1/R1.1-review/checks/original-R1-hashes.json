@@ -1,0 +1,56 @@
+{
+  "eprj3-intro.md": {
+    "current": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f",
+    "archived": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f",
+    "same": true,
+    "bytes": 5831
+  },
+  "project1.eprj3": {
+    "current": "f151fdc2642e684d8f628d00212d893bd8f9ac392167f29632612624a0f1664a",
+    "archived": "f8d797a3db61373573c1af580ba73377bb85f1a0c421c55735a69f4a1162f2ab",
+    "same": false,
+    "bytes": 3342
+  },
+  "panel/Panel1.epan2": {
+    "current": "479a33b43589eb891fe0b29e5fb53f7641e19859b02e89551b7942b3c0fa6054",
+    "archived": "479a33b43589eb891fe0b29e5fb53f7641e19859b02e89551b7942b3c0fa6054",
+    "same": true,
+    "bytes": 294
+  },
+  "pcb/PCB1.epcb2": {
+    "current": "b1067b2a566ad1e85e78af1240ae6e1ba68c7f2019582e4a91a361b72ef581ed",
+    "archived": "6ef79b5436c2b05e2002e681153a3acfca4b873eac8d406f557fc001862f8642",
+    "same": false,
+    "bytes": 1117107
+  },
+  "sch/Schematic1/P1.esch2": {
+    "current": "6d858de3fe219018de610ef27cbe1b0d5609f6ea23c0d64ccf5534bc6cffcc18",
+    "archived": "6d858de3fe219018de610ef27cbe1b0d5609f6ea23c0d64ccf5534bc6cffcc18",
+    "same": true,
+    "bytes": 339976
+  },
+  "sch/Schematic1/P2.esch2": {
+    "current": "6fe5df3c9a6f7b1fa7b0f218f7f0c8168a73568cfd9a9942c768bf07fdd9a48c",
+    "archived": "6fe5df3c9a6f7b1fa7b0f218f7f0c8168a73568cfd9a9942c768bf07fdd9a48c",
+    "same": true,
+    "bytes": 773884
+  },
+  "sch/Schematic1/P3.esch2": {
+    "current": "0a6e5e7040c302c39b31d94e7a2c930e5929c4f646cb26eb348ec34be0d907a9",
+    "archived": "0a6e5e7040c302c39b31d94e7a2c930e5929c4f646cb26eb348ec34be0d907a9",
+    "same": true,
+    "bytes": 653923
+  },
+  "sch/Schematic1/P4.esch2": {
+    "current": "77b4397ce81faf772170b16353e247c1fed547390a4b03316e4cd6684c4f4bdd",
+    "archived": "77b4397ce81faf772170b16353e247c1fed547390a4b03316e4cd6684c4f4bdd",
+    "same": true,
+    "bytes": 369820
+  },
+  "sch/Schematic1/Schematic1.ecfg": {
+    "current": "eddf0ddccac67d20a8e9e45c4dd2a859e8190849f46b7af5099a2d44b490a83b",
+    "archived": "eddf0ddccac67d20a8e9e45c4dd2a859e8190849f46b7af5099a2d44b490a83b",
+    "same": true,
+    "bytes": 331
+  }
+}

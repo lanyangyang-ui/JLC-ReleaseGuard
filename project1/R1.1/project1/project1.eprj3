@@ -1,0 +1,123 @@
+{
+  "name": "project1",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-31 21:51:23",
+  "updated_at": "2026-12-31 21:51:23",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "RG-02 四层采集板第一代工程：两路 0-10V、两路 4-20mA、RS-485、SWD；用于嘉立创EDA AI大赛报名立项。",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "7fdb5bc113dce78c",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "b42e575984c6b6d8": {
+        "uuid": "b42e575984c6b6d8",
+        "title": "project1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "a206ff00aa8ff3a7": {
+        "uuid": "a206ff00aa8ff3a7",
+        "name": "Schematic1",
+        "board": "b42e575984c6b6d8",
+        "source": "",
+        "version": "1798816268593",
+        "updateTime": 1798816268593
+      }
+    },
+    "sheets": {
+      "1fd840bafee1591d": {
+        "uuid": "1fd840bafee1591d",
+        "title": "P1",
+        "schematic_uuid": "a206ff00aa8ff3a7",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798816267251",
+        "updateTime": 1798816267251
+      },
+      "275567b8dc52207a": {
+        "uuid": "275567b8dc52207a",
+        "title": "P2",
+        "schematic_uuid": "a206ff00aa8ff3a7",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798816268593",
+        "updateTime": 1798816268593
+      },
+      "0d602268187e39e4": {
+        "uuid": "0d602268187e39e4",
+        "title": "P3",
+        "schematic_uuid": "a206ff00aa8ff3a7",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798731959033",
+        "updateTime": 1798731959033
+      },
+      "d9fb4bdffbe9080a": {
+        "uuid": "d9fb4bdffbe9080a",
+        "title": "P4",
+        "schematic_uuid": "a206ff00aa8ff3a7",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798730248003",
+        "updateTime": 1798730248003
+      }
+    },
+    "pcbs": {
+      "068ac869adae9cd9": {
+        "uuid": "068ac869adae9cd9",
+        "title": "PCB1",
+        "board": "b42e575984c6b6d8",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798817594323",
+        "updateTime": 1798817594323
+      }
+    },
+    "panels": {
+      "9a3b1421fda6f453": {
+        "uuid": "9a3b1421fda6f453",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "7fdb5bc113dce78c",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

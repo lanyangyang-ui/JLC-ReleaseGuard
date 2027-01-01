@@ -1,0 +1,37 @@
+{
+  "project1-R1.1-SCH.net": {
+    "staging_file": "project1-SCH.net",
+    "sha256": "0fe24838909f61b0c475a3f17a2e75a3ce1c3c18a3fed77bafa30adaee80d316",
+    "size": 68588
+  },
+  "project1-R1.1-P1-P4.zip": {
+    "staging_file": "project1-P1-P4.zip",
+    "sha256": "0382ae4747da2e51b061e8441a1d04a7f4b2a47883fdd286ce03885ab60210f8",
+    "size": 3371966
+  },
+  "project1-R1.1-Gerber.zip": {
+    "staging_file": "project1-R1-Gerber.zip",
+    "sha256": "0d472e174e23b2fbc5d1f880fa6981a6b2f360fd125ce3aeb2f54bfe02c37082",
+    "size": 117092
+  },
+  "project1-R1.1-BOM.tsv": {
+    "staging_file": "project1-R1-BOM.tsv",
+    "sha256": "83bd5ea39535c971d4a683fdd4414790778bdd1295c31884f5232b44e3e591d7",
+    "size": 5198
+  },
+  "project1-R1.1-CPL.tsv": {
+    "staging_file": "project1-R1-CPL.tsv",
+    "sha256": "266144bad645783eea0442aeeab868153186c2a50efc89d3d7e5fa29e9a43307",
+    "size": 23842
+  },
+  "project1-R1.1-IPC.ipc": {
+    "staging_file": "project1-R1-IPC.ipc",
+    "sha256": "1c6170a413f79f0c1fc70a44d536f8bb01e27cfe5660bbc77d3e71869823fc61",
+    "size": 29417
+  },
+  "project1-R1.1-PCB.net": {
+    "staging_file": "project1-PCB.net",
+    "sha256": "594224d1cb146269a9ca0ff1a1739694733b06fdfb9957c96b33f959ff5d2f07",
+    "size": 68914
+  }
+}

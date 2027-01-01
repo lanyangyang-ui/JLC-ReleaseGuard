@@ -1,0 +1,459 @@
+{
+  "source_compared_with_R1": {
+    "vias": false,
+    "prims": true,
+    "pours": true,
+    "lines": false,
+    "holes": true,
+    "regions": true,
+    "stack": false
+  },
+  "rules_equal_R1": false,
+  "gerber_compare": {
+    "Gerber_TopLayer.GTL": false,
+    "Gerber_BottomLayer.GBL": false,
+    "Gerber_TopSilkscreenLayer.GTO": false,
+    "Gerber_BottomSilkscreenLayer.GBO": true,
+    "Gerber_TopSolderMaskLayer.GTS": false,
+    "Gerber_BottomSolderMaskLayer.GBS": false,
+    "Gerber_TopPasteMaskLayer.GTP": false,
+    "Gerber_BoardOutlineLayer.GKO": true,
+    "Gerber_DocumentLayer.GDL": false,
+    "Gerber_InnerLayer1.G1": false,
+    "Gerber_InnerLayer2.G2": false,
+    "Gerber_DrillDrawingLayer.GDD": false,
+    "Gerber_CustomLayer1.GCL": true,
+    "Drill_PTH_Through.DRL": false,
+    "Drill_NPTH_Through.DRL": true,
+    "Drill_PTH_Through_Via.DRL": false,
+    "FlyingProbeTesting.json": false,
+    "PCB下单必读.txt": true
+  },
+  "pins": {
+    "pads": 205,
+    "connected": 171,
+    "nets": 39,
+    "unassigned": 34,
+    "diff_R1": [
+      [
+        "C60.1",
+        "3V3"
+      ],
+      [
+        "C60.2",
+        "GND"
+      ],
+      [
+        "C61.1",
+        "3V3"
+      ],
+      [
+        "C61.2",
+        "GND"
+      ],
+      [
+        "R32.1",
+        "I1_IN"
+      ],
+      [
+        "R32.1",
+        "I1_ISO"
+      ],
+      [
+        "R42.1",
+        "I2_IN"
+      ],
+      [
+        "R42.1",
+        "I2_ISO"
+      ],
+      [
+        "R60.1",
+        "AIN_EN"
+      ],
+      [
+        "R60.2",
+        "GND"
+      ],
+      [
+        "U3.3",
+        "V1_DIV"
+      ],
+      [
+        "U3.3",
+        "V1_ISO"
+      ],
+      [
+        "U3.5",
+        "V2_DIV"
+      ],
+      [
+        "U3.5",
+        "V2_ISO"
+      ],
+      [
+        "U6.1",
+        "AIN_EN"
+      ],
+      [
+        "U6.10",
+        "AIN_EN"
+      ],
+      [
+        "U6.11",
+        "I1_ISO"
+      ],
+      [
+        "U6.12",
+        "I1_IN"
+      ],
+      [
+        "U6.13",
+        "AIN_EN"
+      ],
+      [
+        "U6.14",
+        "3V3"
+      ],
+      [
+        "U6.2",
+        "V1_DIV"
+      ],
+      [
+        "U6.3",
+        "V1_ISO"
+      ],
+      [
+        "U6.4",
+        "AIN_EN"
+      ],
+      [
+        "U6.5",
+        "V2_DIV"
+      ],
+      [
+        "U6.6",
+        "V2_ISO"
+      ],
+      [
+        "U6.7",
+        "GND"
+      ],
+      [
+        "U6.8",
+        "I2_ISO"
+      ],
+      [
+        "U6.9",
+        "I2_IN"
+      ],
+      [
+        "U7.1",
+        "GND"
+      ],
+      [
+        "U7.2",
+        "AIN_EN"
+      ],
+      [
+        "U7.3",
+        "3V3"
+      ]
+    ],
+    "max_mm_delta_to_R1_pin_map": 0.5893,
+    "net_diff": [],
+    "sch_diff": [],
+    "project1-SCH.net": [
+      171,
+      true,
+      false
+    ],
+    "project1-PCB.net": [
+      171,
+      true,
+      false
+    ]
+  },
+  "parts": {
+    "bom_rows": 32,
+    "refs": 60,
+    "cpl": 60,
+    "issues": [],
+    "same_BOM_CPL_as_R1": false
+  },
+  "outline_mm": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      60.0
+    ],
+    [
+      90.0,
+      60.0
+    ],
+    [
+      90.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "holes": [
+    [
+      5.0,
+      5.0,
+      3.2
+    ],
+    [
+      85.0,
+      5.0,
+      3.2
+    ],
+    [
+      85.0,
+      55.0,
+      3.2
+    ],
+    [
+      5.0,
+      55.0,
+      3.2
+    ]
+  ],
+  "pth_incl_via": 89,
+  "vias": 64,
+  "ipc": {
+    "pads": 205,
+    "vias": 64,
+    "max_mm_delta": 1.5888218580782548e-14,
+    "net_diff": []
+  },
+  "drill_pads": {
+    "TP1.1": [
+      76.4,
+      48.5,
+      2.0
+    ],
+    "TP2.1": [
+      30.0,
+      55.0,
+      2.0
+    ],
+    "TP3.1": [
+      67.0,
+      45.9,
+      2.0
+    ],
+    "TP4.1": [
+      73.0,
+      44.25,
+      2.0
+    ],
+    "TP5.1": [
+      39.5,
+      35.6,
+      2.0
+    ],
+    "J1.2": [
+      77.65,
+      55.0,
+      1.0
+    ],
+    "J1.1": [
+      75.15,
+      55.0,
+      1.0
+    ],
+    "J2.1": [
+      5.4,
+      44.25016,
+      1.6
+    ],
+    "J2.2": [
+      5.39992,
+      40.75019,
+      1.6
+    ],
+    "J2.3": [
+      5.4,
+      37.25014,
+      1.6
+    ],
+    "J2.4": [
+      5.4,
+      33.75015,
+      1.6
+    ],
+    "J3.1": [
+      5.4,
+      24.25015,
+      1.6
+    ],
+    "J3.2": [
+      5.39992,
+      20.75019,
+      1.6
+    ],
+    "J3.3": [
+      5.4,
+      17.25014,
+      1.6
+    ],
+    "J3.4": [
+      5.4,
+      13.75015,
+      1.6
+    ],
+    "J4.1": [
+      85.0,
+      23.49988,
+      1.2
+    ],
+    "J4.2": [
+      85.0,
+      26.99987,
+      1.2
+    ],
+    "J4.3": [
+      85.0,
+      30.49987,
+      1.2
+    ],
+    "J5.1": [
+      49.92,
+      5.0,
+      1.10002
+    ],
+    "J5.2": [
+      52.46,
+      5.0,
+      1.10002
+    ],
+    "J5.3": [
+      55.0,
+      5.0,
+      1.10002
+    ],
+    "J5.4": [
+      57.54,
+      5.0,
+      1.10002
+    ],
+    "J5.5": [
+      60.08,
+      5.0,
+      1.10002
+    ],
+    "JP1.2": [
+      82.5,
+      17.47,
+      1.10002
+    ],
+    "JP1.1": [
+      82.5,
+      14.93,
+      1.10002
+    ]
+  },
+  "opens": [],
+  "shorts": [],
+  "layers": [
+    {
+      "layer": 1,
+      "area_mm2": 341.0123,
+      "min_labeled_gap_mm": 0.165743,
+      "pair": [
+        [
+          "I2C_SDA"
+        ],
+        [
+          "I2C_SCL"
+        ]
+      ],
+      "copper_to_outer_edge": 3.65001,
+      "min_hole_centre_clearance_check": 6.45,
+      "unlabelled": 0
+    },
+    {
+      "layer": 2,
+      "area_mm2": 4856.4297,
+      "min_labeled_gap_mm": 0.173172,
+      "pair": [
+        [
+          "SWDIO"
+        ],
+        [
+          "UART_RX"
+        ]
+      ],
+      "copper_to_outer_edge": 0.55,
+      "min_hole_centre_clearance_check": 4.35,
+      "unlabelled": 0
+    },
+    {
+      "layer": 3,
+      "area_mm2": 4840.3943,
+      "min_labeled_gap_mm": 0.173172,
+      "pair": [
+        [
+          "SWDIO"
+        ],
+        [
+          "UART_RX"
+        ]
+      ],
+      "copper_to_outer_edge": 0.55,
+      "min_hole_centre_clearance_check": 4.35,
+      "unlabelled": 0
+    },
+    {
+      "layer": 4,
+      "area_mm2": 273.8775,
+      "min_labeled_gap_mm": 0.173172,
+      "pair": [
+        [
+          "SWDIO"
+        ],
+        [
+          "UART_RX"
+        ]
+      ],
+      "copper_to_outer_edge": 3.073,
+      "min_hole_centre_clearance_check": 6.45,
+      "unlabelled": 0
+    }
+  ],
+  "windows_mil": {
+    "A1": [
+      30.0,
+      30.0,
+      30.0
+    ],
+    "A2": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "B1": [
+      12.0,
+      12.0,
+      12.0
+    ],
+    "B2": [
+      30.0,
+      30.0,
+      30.0
+    ]
+  },
+  "ground_window_mm2": 24.0,
+  "geo_tracks": 280,
+  "gerber_tracks": 280,
+  "unmatched_source_lines": [],
+  "unmatched_gerber_count": 0,
+  "overlaps_1um_grid": []
+}

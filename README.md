@@ -4,7 +4,15 @@
 
 **文档版本：** v0.1，方案评审稿  
 **对应立项：** [PCB 量产错版溯源与交付核验](#project-scope) · AI Agent 赛道  
-**当前进度：** project1 R1 已进入工程评审，暂不投板。下文为原始规划，交付状态以 R1 审查资料为准。
+**当前进度：** R1.1 工程修正版已归档，暂不投板。下文保留 R1 历史与原始设计规划。
+
+## project1 R1.1 工程修正版（非 R2）
+
+[修复记录与使用说明](project1/R1.1/README.md) · [嘉立创 EDA 工程](project1/R1.1/project1/project1.eprj3) · [下载完整修正版 ZIP](project1/project1-R1.1-工程修正版.zip) · [接线图](project1/R1.1/R1.1-review/views/wiring.png) · [复验摘要](project1/R1.1/R1.1-review/checks/verified.json)
+
+请解压后保留整个 `project1/` 工程目录。R1.1 改用多层制造规则和对称四层候选叠层，修正 J1 封装与 J4 接线标注。原理图、布局和物料已有变化，不可混用 R1 制造文件。
+
+R1 原有 146 项格式错误；R1.1 严格格式检查为 **0 错误、0 警告**，另有 5 条跨文档引用信息。随包原生 DRC 记录显示违规 0、飞线 0，独立核验未发现开路或短路。以上为工程文件复验，未打样、未做实物掉电测试，未完成板厂 DFM 或量产签核，**暂不投板**。现有 8 个离线案例仍绑定 R1，不是 R1.1 验收结果。
 
 **可运行测试：** [安装步骤、8 个案例和预期结果](tests/README.md) · [实测报告](tests/sample-result.json)。在仓库根目录运行 `python -X utf8 -B tests/run_cases.py`（Python 3.10+，仅标准库）。覆盖 R1 基准、3 个结构化工单分支和 4 项文件异常；不代表在线模型或完整 R2 验收。 [下载 R1 可运行测试案例 ZIP](tests/project1-R1-可运行测试案例.zip)
 

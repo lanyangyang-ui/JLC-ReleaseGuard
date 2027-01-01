@@ -1,0 +1,85 @@
+{
+  "revision": "R1.1",
+  "pcb": "PCB1",
+  "reference": "R1",
+  "sample_is_not_R2": true,
+  "status": "Engineering review only",
+  "electrical": {
+    "parts": 60,
+    "pads": 205,
+    "connected": 171,
+    "net_count": 39,
+    "drc": "passed",
+    "violations": 0,
+    "failedRules": 0,
+    "ratlines": 0,
+    "opens": [],
+    "shorts": []
+  },
+  "settings": {
+    "template": "JLCPCB Capability(Multiple Layers Board)",
+    "three_spacing_tables_track_options_via_limits_match_library": true,
+    "stackup_mm_incl_masks": 1.60002,
+    "fabrication_approval": false
+  },
+  "silk": {
+    "min_pad_mm": 0.1511,
+    "min_U4_mm": 0.256389,
+    "min_mask_bridge_mm": 0.12987,
+    "via_intersections": [],
+    "below_0.15mm": 0
+  },
+  "scale": {
+    "logic_simulated": false,
+    "power_down_measured": false,
+    "dfm_signoff": false
+  },
+  "format": {
+    "Panel1": {
+      "error": 0,
+      "warning": 0,
+      "info": 0,
+      "byCode": {}
+    },
+    "PCB1": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "P1": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "P2": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "P3": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "P4": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "all_created_sessions_closed": true,
+  "count": 13,
+  "final": {
+    "sessionId": "55dec247-b725-4fc2-b0d8-5c17935cd945",
+    "status": "closed",
+    "headless": true
+  },
+  "closed": [
+    {
+      "sessionId": "0d86274a-d8ba-428e-b6ad-ff1b86f95ce5",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "1326d5fb-d122-405d-b20e-85fb346ca35b",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "e25f4366-926e-4e40-a89a-819e2273e7a7",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "fa65d42b-81e1-46e9-9316-83eef6a92fd1",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "b1bf8780-e4b6-45e9-a176-f9a3dd7c5f7e",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "7e0d0b1e-e72d-4e75-9e29-9484bdd2537a",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "b513050b-32cc-4c50-aa56-b94b56b993c4",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "311365b8-2bc4-49bc-a2d6-e7dc08b7321f",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "be8944d8-5bab-4f3b-9e7e-5621bd9b0d50",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "70ba3260-6a45-473b-b91f-e1771bcf8660",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "d692300e-f3d4-4578-a8b8-75335ad1926b",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "e5d191a9-9ae8-4db9-a4a3-abc7d4c0820d",
+      "status": "closed",
+      "headless": true
+    },
+    {
+      "sessionId": "55dec247-b725-4fc2-b0d8-5c17935cd945",
+      "status": "closed",
+      "headless": true
+    }
+  ],
+  "remaining_own": 0,
+  "original_unmodified": true
+}
